@@ -434,7 +434,7 @@
       </div>
       <div class="flex flex-wrap items-center gap-2.5">
         <button id="openPromoHintBtn" type="button" class="px-3.5 py-2 rounded-full bg-[#E6C17A]/35 hover:bg-[#E6C17A]/60 text-xs font-bold text-[#430A10] transition">
-          Promo: <span class="underline">WOK10</span> (10% off)
+          Promo: <span class="underline">KNOCK10</span> (10% off)
         </button>
         <a href="menu.html" class="px-4 py-2 rounded-full bg-[#E02424] hover:bg-[#c81e1e] text-white text-xs font-bold uppercase tracking-wider transition inline-flex items-center gap-1.5 shadow-sm">View Full Menu →</a>
           <button id="spinPlateBtn" type="button" class="px-4 py-2 rounded-full bg-[#5A1017] hover:bg-[#E02424] text-white text-xs font-bold uppercase tracking-wider transition inline-flex items-center gap-1.5 shadow-sm">
@@ -499,7 +499,7 @@
           <div id="receiptItems" class="py-4 space-y-3 min-h-[130px] max-h-[245px] overflow-y-auto custom-scroll pr-1 font-mono text-xs"></div>
 
           <form id="promoFormDesktop" class="pt-3 border-t border-[#E8E0D4] flex items-center gap-1.5">
-            <input id="promoInputDesktop" type="text" placeholder="PROMO (WOK10)" class="flex-1 min-w-0 px-2.5 py-1.5 rounded-lg bg-[#F7F2E8] border border-[#D8CEBE] font-mono text-[11px] text-[#4A0D13] placeholder-[#8C7D74] focus:outline-none focus:border-[#4A0D13] uppercase" />
+            <input id="promoInputDesktop" type="text" placeholder="PROMO (KNOCK10)" class="flex-1 min-w-0 px-2.5 py-1.5 rounded-lg bg-[#F7F2E8] border border-[#D8CEBE] font-mono text-[11px] text-[#4A0D13] placeholder-[#8C7D74] focus:outline-none focus:border-[#4A0D13] uppercase" />
             <button type="submit" class="px-3 py-1.5 rounded-lg bg-[#EFE7D8] hover:bg-[#4A0D13] hover:text-white text-[#4A0D13] font-mono text-[11px] font-bold transition">Apply</button>
           </form>
           <div id="promoStatusDesktop" class="hidden mt-1.5 font-mono text-[11px] text-emerald-700 flex items-center justify-between"></div>
@@ -715,7 +715,7 @@
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-white/10">
         <div>
           <span id="brandNameFooter" class="font-display text-2xl text-white tracking-wider">KNOCKBOX COFFEE</span>
-          <p class="text-[#F3ECE0]/60 mt-1">Join the VIP Wok Club for seasonal drops and instant 10% off code <strong class="text-[#E6C17A]">WOK10</strong>.</p>
+          <p class="text-[#F3ECE0]/60 mt-1">Join the VIP Club for seasonal drops and instant 10% off code <strong class="text-[#E6C17A]">KNOCK10</strong>.</p>
         </div>
         <form id="newsletterForm" class="flex items-center gap-2 w-full md:w-auto">
           <input id="newsletterEmail" autocomplete="email" type="email" required placeholder="Enter your email..." class="flex-1 md:w-64 px-4 py-2.5 rounded-full bg-white/10 border border-white/15 text-white placeholder-white/45 focus:outline-none focus:border-[#E6C17A]" />
@@ -772,7 +772,7 @@
         <p class="text-xs text-[#430A10]/75 leading-relaxed">Sign in to edit restaurant details, add or remove menu dishes, and manage kitchen order status.</p>
         <div>
           <label class="block text-xs font-bold uppercase tracking-wider text-[#430A10] mb-1">Owner Email</label>
-          <input id="adminEmailInput" type="email" required placeholder="admin@thewok.com" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#430A10]/20 text-sm focus:outline-none focus:border-[#E02424]" />
+          <input id="adminEmailInput" type="email" required placeholder="owner@restaurant.com" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#430A10]/20 text-sm focus:outline-none focus:border-[#E02424]" />
         </div>
         <div>
           <label class="block text-xs font-bold uppercase tracking-wider text-[#430A10] mb-1">Password</label>
@@ -914,7 +914,7 @@
           <div id="checkoutItemsList" class="space-y-2 max-h-40 overflow-y-auto custom-scroll pr-1 text-xs"></div>
 
           <div class="pt-2 border-t border-[#430A10]/10 flex items-center gap-2">
-            <input id="promoInputModal" type="text" placeholder="Promo code (try WOK10)" class="flex-1 px-3 py-1.5 rounded-lg bg-[#F3ECE0]/60 border border-[#430A10]/15 text-xs uppercase focus:outline-none focus:border-[#E02424]" />
+            <input id="promoInputModal" type="text" placeholder="Promo code (try KNOCK10)" class="flex-1 px-3 py-1.5 rounded-lg bg-[#F3ECE0]/60 border border-[#430A10]/15 text-xs uppercase focus:outline-none focus:border-[#E02424]" />
             <button id="applyPromoModalBtn" type="button" class="px-3.5 py-1.5 rounded-lg bg-[#430A10] text-white text-xs font-bold hover:bg-[#E02424] transition">Apply</button>
           </div>
 
@@ -1434,7 +1434,7 @@
         `★`,
         `${restaurantConfig.name.toUpperCase()} • ${restaurantConfig.address.toUpperCase()}`,
         `★`,
-        `USE CODE WOK10 FOR 10% OFF YOUR TABLE`,
+        `USE CODE KNOCK10 FOR 10% OFF YOUR TABLE`,
         `★`
       ];
       marquee.innerHTML = [...items, ...items].map(txt =>
@@ -2671,7 +2671,7 @@
     document.getElementById('newsletterForm').addEventListener('submit', (e) => {
       e.preventDefault();
       e.target.reset();
-      showToast('Welcome to the VIP Wok Club! Use code WOK10 at checkout.');
+      showToast('Welcome to the VIP Club! Use code KNOCK10 at checkout.');
     });
 
     // Hero & Filter Listeners
@@ -2777,7 +2777,7 @@
     });
 
     document.getElementById('openPromoHintBtn').addEventListener('click', () => {
-      applyPromoCode('WOK10');
+      applyPromoCode('KNOCK10');
     });
 
     // Mobile Menu Toggle
